@@ -1,0 +1,34 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-MainApplication<uploadreport>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.jatismobile.uploadreport.MainApplication",
+            "projectName": "uploadreport",
+            "vmArgs": "-Dspring.config.location=D:/kerjaan/dummy/uploadreport/src/main/resources/application.properties",
+            "envFile": "${workspaceFolder}/.env"
+        },
+        {
+            "type": "java",
+            "name": "Spring Boot-MainApplication<uploadreport>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.jatismobile.uploadreport.MainApplication",
+            "projectName": "uploadreport",
+            "vmArgs": "-Dspring.config.location=D:/kerjaan/dummy/uploadreport/src/main/resources/application.properties",
+            "envFile": "${workspaceFolder}/.env"
+        },
+        {
+            "type": "java",
+            "name": "Spring Boot-MainApplication<equitytest>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.jatismobile.uploadreport.MainApplication",
+            "projectName": "equitytest",
+            "vmArgs": "-Dspring.config.location=D:/kerjaan/dummy/uploadreport/src/main/resources/application.properties",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
